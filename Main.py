@@ -1,1 +1,1 @@
-main.py
+print("Trading Bot Started")
